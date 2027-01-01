@@ -9,13 +9,14 @@ def load_json(path: str | Path) -> dict:
 
 
 def lookup_term(term: str, glossary: dict) -> dict:
-    """Returns Kannada meaning and analogy, or a friendly fallback."""
+    """Returns Kannada meaning, Kannada explanation, and analogy, or a friendly fallback."""
     key = normalize_word(term)
     if key in glossary:
         entry = glossary[key]
         return {
             "term": key,
             "kannada": entry["kannada"],
+            "simple_kn": entry.get("simple_kn", "ಕನ್ನಡ ವಿವರಣೆ ಶೀಘ್ರದಲ್ಲೇ ಸೇರಿಸಲಾಗುವುದು."),
             "simple_en": entry["simple_en"],
             "analogy": entry["analogy"],
             "found": True,
@@ -23,6 +24,7 @@ def lookup_term(term: str, glossary: dict) -> dict:
     return {
         "term": key,
         "kannada": "ಇನ್ನಷ್ಟು ಸೇರಿಸಬೇಕಿದೆ (Definition pending)",
+        "simple_kn": "ಈ ಪದ ಇನ್ನೂ 1st PUC ಪದಕೋಶದಲ್ಲಿ ಸೇರಿಲ್ಲ.",
         "simple_en": "Not in the starter 1st PUC glossary yet.",
         "analogy": "Ask your teacher or add this term to data/glossary.json.",
         "found": False,

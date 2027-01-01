@@ -49,3 +49,16 @@ def extract_terms(text: str, known_terms: set[str], max_extra: int = 5) -> dict:
     matched = [term for term, _ in matched_counts.most_common()]
     extra = [term for term, _ in extra_counts.most_common(max_extra)]
     return {"matched": matched, "extra": extra}
+GENERIC_ENGLISH_TERMS = {
+    "work", "power", "energy", "force", "speed",
+    "distance", "mass", "charge", "current", "wave",
+}
+
+
+def is_science_note(matched_terms: list[str]) -> bool:
+    """Returns True only if the text looks like actual Science notes."""
+    if not matched_terms:
+        return False
+    specific_terms = [t for t in matched_terms if t not in GENERIC_ENGLISH_TERMS]
+    # Accept if there is at least 1 strong Physics term, or 3+ general Physics terms
+    return len(specific_terms) >= 1

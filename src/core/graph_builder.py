@@ -1,25 +1,31 @@
 from collections import deque
 
 
-def collect_with_prerequisites(target_terms: list[str], prereq_map: dict) -> set[str]:
-    """Pulls in any missing foundation concepts needed for the target terms."""
+def collect_with_prerequisites(
+    target_terms: list[str], prereq_map: dict, max_depth: int | None = None
+) -> set[str]:
+    """Pulls in foundation concepts up to max_depth levels deep."""
     needed = set()
-    stack = list(target_terms)
+    queue = deque((term, 0) for term in target_terms)
 
-    while stack:
-        term = stack.pop()
+    while queue:
+        term, depth = queue.popleft()
         if term in needed:
             continue
         needed.add(term)
+        if max_depth is not None and depth >= max_depth:
+            continue
         for parent in prereq_map.get(term, []):
             if parent not in needed:
-                stack.append(parent)
+                queue.append((parent, depth + 1))
     return needed
 
 
-def order_concepts(target_terms: list[str], prereq_map: dict) -> list[str]:
+def order_concepts(
+    target_terms: list[str], prereq_map: dict, max_depth: int | None = None
+) -> list[str]:
     """Sorts concepts from basic to advanced using topological sort."""
-    nodes = collect_with_prerequisites(target_terms, prereq_map)
+    nodes = collect_with_prerequisites(target_terms, prereq_map, max_depth=max_depth)
     in_degree = {node: 0 for node in nodes}
     children = {node: [] for node in nodes}
 

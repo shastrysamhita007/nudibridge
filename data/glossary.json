@@ -1,77 +1,182 @@
 {
   "scalar": {
     "kannada": "ಅದಿಶ ರಾಶಿ (Adisha Rashi)",
+    "simple_kn": "ಕೇವಲ ಪರಿಮಾಣ (ಅಳತೆ) ಮಾತ್ರ ಇರುವ, ದಿಕ್ಕು ಇಲ್ಲದ ರಾಶಿ.",
     "simple_en": "A quantity with only magnitude (size), no direction.",
     "analogy": "Like saying 'I drank 2 litres of water'—direction doesn't matter."
   },
   "vector": {
     "kannada": "ಸದಿಶ ರಾಶಿ (Sadisha Rashi)",
+    "simple_kn": "ಪರಿಮಾಣ ಮತ್ತು ದಿಕ್ಕು ಎರಡೂ ಇರುವ ರಾಶಿ.",
     "simple_en": "A quantity with both magnitude and direction.",
     "analogy": "Like saying 'walk 500 m North'—both distance and direction matter."
   },
   "distance": {
     "kannada": "ದೂರ (Doora)",
+    "simple_kn": "ಚಲಿಸುವ ವಸ್ತುವು ಕ್ರಮಿಸಿದ ಒಟ್ಟು ದಾರಿಯ ಉದ್ದ (ಅದಿಶ ರಾಶಿ).",
     "simple_en": "Total path length covered by a moving object (scalar).",
     "analogy": "Like the total reading added on a bike's odometer."
   },
   "displacement": {
     "kannada": "ಸ್ಥಾನಪಲ್ಲಟ (Sthanapallata)",
+    "simple_kn": "ಪ್ರಾರಂಭದ ಬಿಂದುವಿನಿಂದ ಅಂತ್ಯದ ಬಿಂದುವಿಗಿರುವ ಅತ್ಯಂತ ಕಡಿಮೆ ನೇರ ದೂರ ಮತ್ತು ದಿಕ್ಕು (ಸದಿಶ ರಾಶಿ).",
     "simple_en": "Shortest straight-line change from start to end point (vector).",
     "analogy": "If you walk around a park and return to the gate, distance is huge but displacement is zero."
   },
   "speed": {
     "kannada": "ಜವ (Java)",
+    "simple_kn": "ಒಂದು ಏಕಮಾನ ಸಮಯದಲ್ಲಿ ವಸ್ತುವು ಕ್ರಮಿಸಿದ ದೂರ (ಅದಿಶ ರಾಶಿ).",
     "simple_en": "How fast distance is covered per unit time (scalar).",
     "analogy": "A bus meter showing 50 km/h without telling which direction it goes."
   },
   "velocity": {
     "kannada": "ವೇಗ (Vega)",
+    "simple_kn": "ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ಸಮಯದೊಂದಿಗೆ ಸ್ಥಾನಪಲ್ಲಟವಾಗುವ ದರ (ಸದಿಶ ರಾಶಿ).",
     "simple_en": "Rate of change of displacement with direction (vector).",
     "analogy": "Saying a train travels 60 km/h towards Mysuru."
   },
   "acceleration": {
     "kannada": "ವೇಗೋತ್ಕರ್ಷ (Vegotkarsha)",
+    "simple_kn": "ಸಮಯದೊಂದಿಗೆ ವಸ್ತುವಿನ ವೇಗದಲ್ಲಿ ಉಂಟಾಗುವ ಬದಲಾವಣೆಯ ದರ.",
     "simple_en": "How quickly velocity changes with time.",
     "analogy": "Twisting a scooter's accelerator to pick up speed after a green signal."
   },
   "mass": {
     "kannada": "ದ್ರವ್ಯರಾಶಿ (Dravyarashi)",
+    "simple_kn": "ಒಂದು ವಸ್ತುವಿನ ಒಳಗಿರುವ ದ್ರವ್ಯದ (ಪದಾರ್ಥದ) ಒಟ್ಟು ಪ್ರಮಾಣ.",
     "simple_en": "Amount of matter inside an object.",
     "analogy": "A full rice sack has more mass than an empty sack—even on the Moon."
   },
   "inertia": {
     "kannada": "ಜಡತ್ವ (Jadatva)",
+    "simple_kn": "ವಸ್ತುವು ತನ್ನ ನಿಶ್ಚಲ ಅಥವಾ ಚಲನೆಯ ಸ್ಥಿತಿಯ ಬದಲಾವಣೆಯನ್ನು ವಿರೋಧಿಸುವ ಸಹಜ ಗುಣ.",
     "simple_en": "Tendency of an object to resist any change in its state of motion.",
     "analogy": "Standing passengers lurch forward when a bus brakes suddenly."
   },
   "force": {
     "kannada": "ಬಲ (Bala)",
+    "simple_kn": "ವಸ್ತುವಿನ ಚಲನೆಯ ಸ್ಥಿತಿ ಅಥವಾ ಆಕಾರವನ್ನು ಬದಲಾಯಿಸುವ ತಳ್ಳುವಿಕೆ ಅಥವಾ ಎಳೆಯುವಿಕೆ (F = m × a).",
     "simple_en": "A push or pull that can change an object's motion or shape (F = m × a).",
     "analogy": "Pushing a stalled bicycle to get it moving."
   },
   "momentum": {
     "kannada": "ಸಂವೇಗ (Samvega)",
+    "simple_kn": "ಚಲಿಸುತ್ತಿರುವ ವಸ್ತುವಿನ ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗದ ಗುಣಲಬ್ಧ (p = m × v).",
     "simple_en": "Quantity of motion of a moving body (p = m × v).",
     "analogy": "A loaded truck is much harder to stop than a bicycle at the same speed."
   },
   "friction": {
     "kannada": "ಘರ್ಷಣೆ (Gharshaney)",
+    "simple_kn": "ಸಂಪರ್ಕದಲ್ಲಿರುವ ಎರಡು ಮೇಲ್ಮೈಗಳ ನಡುವಿನ ಜಾರುವ ಚಲನೆಯನ್ನು ವಿರೋಧಿಸುವ ಬಲ.",
     "simple_en": "Force that opposes sliding between two surfaces in contact.",
     "analogy": "Why your shoes grip the road while walking and don't slip."
   },
   "work": {
     "kannada": "ಕೆಲಸ (Kelasa)",
+    "simple_kn": "ಬಲವನ್ನು ಪ್ರಯೋಗಿಸಿದಾಗ ವಸ್ತುವು ಬಲದ ದಿಕ್ಕಿನಲ್ಲಿ ಸ್ಥಾನಪಲ್ಲಟಗೊಂಡರೆ ಕೆಲಸವಾಗಿದೆ ಎನ್ನಲಾಗುತ್ತದೆ (W = F × d).",
     "simple_en": "Done when a force moves an object through a displacement (W = F × d).",
     "analogy": "Lifting a school bag upward does work; holding it still while standing does zero physics work."
   },
   "energy": {
     "kannada": "ಶಕ್ತಿ (Shakti)",
+    "simple_kn": "ಕೆಲಸವನ್ನು ಮಾಡುವ ಸಾಮರ್ಥ್ಯ.",
     "simple_en": "The capacity to do work.",
     "analogy": "Like battery charge stored in a phone that lets it run apps."
   },
   "power": {
     "kannada": "ಸಾಮರ್ಥ್ಯ (Samarthya)",
+    "simple_kn": "ಕೆಲಸ ಮಾಡುವ ಅಥವಾ ಶಕ್ತಿಯನ್ನು ಬಳಸುವ ವೇಗದ ದರ (P = W / t).",
     "simple_en": "How fast work is done or energy is used (P = W / t).",
     "analogy": "Two motors lift the same water tank; the one that finishes faster has more power."
+  },
+  "atom": {
+    "kannada": "ಪರಮಾಣು (Paramanu)",
+    "simple_kn": "ಎಲ್ಲಾ ಪದಾರ್ಥಗಳ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಮೂಲಭೂತ ಘಟಕ.",
+    "simple_en": "The tiny basic building block of all matter.",
+    "analogy": "Like a single brick used to build an entire house."
+  },
+  "electron": {
+    "kannada": "ಎಲೆಕ್ಟ್ರಾನ್ (Electron)",
+    "simple_kn": "ಪರಮಾಣುವಿನ ನ್ಯೂಕ್ಲಿಯಸ್ ಸುತ್ತ ಸುತ್ತುವ ಋಣ ವಿದ್ಯುದಾವೇಶದ ಸೂಕ್ಷ್ಮ ಕಣ.",
+    "simple_en": "A tiny negatively charged particle that moves around an atom's nucleus.",
+    "analogy": "Like bees buzzing around a hive—and when they flow in a wire, they create electricity."
+  },
+  "charge": {
+    "kannada": "ವಿದ್ಯುದಾವೇಶ (Vidyudavesha)",
+    "simple_kn": "ಕಣಗಳಲ್ಲಿರುವ ಧನ (+) ಅಥವಾ ಋಣ (-) ವಿದ್ಯುತ್ ಗುಣಧರ್ಮ.",
+    "simple_en": "A basic property of particles (positive or negative) that causes electric forces.",
+    "analogy": "Like rubbing a plastic comb on dry hair so it attracts tiny bits of paper."
+  },
+  "current": {
+    "kannada": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ (Vidyut Pravaha)",
+    "simple_kn": "ವಾಹಕ ತಂತಿಯ ಮೂಲಕ ವಿದ್ಯುದಾವೇಶಗಳು ನಿರಂತರವಾಗಿ ಹರಿಯುವ ದರ.",
+    "simple_en": "The steady flow of electric charge through a wire.",
+    "analogy": "Like water flowing through a pipe—more water per second means stronger current."
+  },
+  "voltage": {
+    "kannada": "ವಿಭವಾಂತರ (Vibhavantara)",
+    "simple_kn": "ವಿದ್ಯುತ್ ಮಂಡಲದಲ್ಲಿ ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ಮುಂದೆ ತಳ್ಳುವ ವಿದ್ಯುತ್ ಒತ್ತಡ (ವಿಭವಾಂತರ).",
+    "simple_en": "The electrical push (potential difference) that drives current through a circuit.",
+    "analogy": "Like water tank height—a higher tank pushes water down the pipe harder."
+  },
+  "resistance": {
+    "kannada": "ರೋಧ (Rodha)",
+    "simple_kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹದ ಹರಿವನ್ನು ತಡೆಯುವ ಅಥವಾ ವಿರೋಧಿಸುವ ವಸ್ತುವಿನ ಗುಣ.",
+    "simple_en": "How strongly a material opposes the flow of electric current.",
+    "analogy": "Like a narrow, bumpy road that slows down traffic."
+  },
+  "circuit": {
+    "kannada": "ವಿದ್ಯುತ್ ಮಂಡಲ (Vidyut Mandala)",
+    "simple_kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹ ಹರಿಯಲು ಇರುವ ಸಂಪೂರ್ಣ ಮುಚ್ಚಿದ ಮಾರ್ಗ.",
+    "simple_en": "A closed loop path that allows electric current to flow.",
+    "analogy": "Like a round-trip bus route—if the road breaks anywhere, buses stop."
+  },
+  "conductor": {
+    "kannada": "ವಾಹಕ (Vahaka)",
+    "simple_kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ಸುಲಭವಾಗಿ ತನ್ನ ಮೂಲಕ ಹರಿಯಲು ಬಿಡುವ ವಸ್ತು (ಉದಾ: ತಾಮ್ರ).",
+    "simple_en": "A material (like copper) that lets electric current flow easily.",
+    "analogy": "Like an open highway with zero toll gates."
+  },
+  "semiconductor": {
+    "kannada": "ಅರೆವಾಹಕ (Arevahaka)",
+    "simple_kn": "ವಾಹಕ ಮತ್ತು ಅವಾಹಕಗಳ ನಡುವಿನ ವಿದ್ಯುತ್ ವಾಹಕತೆಯನ್ನು ನಿಯಂತ್ರಿಸಬಹುದಾದ ವಸ್ತು (ಉದಾ: ಸಿಲಿಕಾನ್).",
+    "simple_en": "A material (like silicon) whose conductivity can be controlled between conductor and insulator.",
+    "analogy": "Like a smart tap that can either block water or let it flow on command."
+  },
+  "diode": {
+    "kannada": "ಡಯೋಡ್ (Diode)",
+    "simple_kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ಕೇವಲ ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಹರಿಯಲು ಬಿಡುವ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಘಟಕ.",
+    "simple_en": "An electronic component that lets electric current flow in only one direction.",
+    "analogy": "Like a one-way street or a bicycle tire valve that lets air in but not out."
+  },
+  "wave": {
+    "kannada": "ತರಂಗ (Taranga)",
+    "simple_kn": "ಪದಾರ್ಥವನ್ನು ಶಾಶ್ವತವಾಗಿ ಸ್ಥಳಾಂತರಿಸದೆ ಶಕ್ತಿಯನ್ನು ಒಂದು ಸ್ಥಳದಿಂದ ಇನ್ನೊಂದು ಸ್ಥಳಕ್ಕೆ ಸಾಗಿಸುವ ಕಂಪನ.",
+    "simple_en": "A disturbance that carries energy from one place to another without moving matter permanently.",
+    "analogy": "Like ripples spreading across a pond after you drop a stone."
+  },
+  "frequency": {
+    "kannada": "ಆವೃತ್ತಿ (Avritti)",
+    "simple_kn": "ಒಂದು ಸೆಕೆಂಡಿನಲ್ಲಿ ಒಂದು ಬಿಂದುವನ್ನು ದಾಟುವ ಸಂಪೂರ್ಣ ತರಂಗಗಳ ಸಂಖ್ಯೆ (ಹರ್ಟ್ಜ್).",
+    "simple_en": "Number of complete waves passing a point every second (measured in Hertz).",
+    "analogy": "Like how many times a pendulum swings back and forth in one second."
+  },
+  "wavelength": {
+    "kannada": "ತರಂಗಾಂತರ (Tarangantara)",
+    "simple_kn": "ಎರಡು ಪಕ್ಕಪಕ್ಕದ ತರಂಗ ಶಿಖರಗಳ ನಡುವಿನ ದೂರ.",
+    "simple_en": "The distance between two neighbouring wave peaks.",
+    "analogy": "Like the gap between one ocean wave crest and the next."
+  },
+  "photon": {
+    "kannada": "ಫೋಟಾನ್ (Photon)",
+    "simple_kn": "ಬೆಳಕಿನ ಶಕ್ತಿಯ ಅತ್ಯಂತ ಸೂಕ್ಷ್ಮ ಪ್ಯಾಕೆಟ್ (ಕಣ).",
+    "simple_en": "A tiny packet (particle) of light energy.",
+    "analogy": "Like rain falling as individual drops instead of one solid sheet of water."
+  },
+  "quantum": {
+    "kannada": "ಕ್ವಾಂಟಮ್ (Quantum)",
+    "simple_kn": "ಶಕ್ತಿ ಅಥವಾ ಪದಾರ್ಥದ ಅತ್ಯಂತ ಚಿಕ್ಕ ನಿಗದಿತ ಪ್ರಮಾಣ (ನಿರಂತರವಾಗಿಲ್ಲದೆ ಹಂತ ಹಂತವಾಗಿರುತ್ತದೆ).",
+    "simple_en": "The smallest discrete packet of energy or matter—not continuous, but in fixed steps.",
+    "analogy": "Like climbing stairs step by step instead of sliding up a smooth ramp."
   }
 }

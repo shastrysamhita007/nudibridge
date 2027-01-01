@@ -6,7 +6,8 @@ def build_markdown_sheet(ordered_entries: list[dict], prereq_map: dict) -> str:
         req_text = ", ".join(r.title() for r in reqs) if reqs else "None (start here!)"
         lines.extend([
             f"## {idx}. {item['term'].title()} — {item['kannada']}",
-            f"- **Simple meaning:** {item['simple_en']}",
+            f"- **ಕನ್ನಡ ವಿವರಣೆ (Kannada):** {item['simple_kn']}",
+            f"- **Simple English:** {item['simple_en']}",
             f"- **Everyday example:** {item['analogy']}",
             f"- **Learn before this:** {req_text}",
             "",
