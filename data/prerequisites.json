@@ -1,0 +1,17 @@
+{
+  "scalar": [],
+  "vector": [],
+  "distance": ["scalar"],
+  "displacement": ["vector"],
+  "speed": ["distance"],
+  "velocity": ["displacement"],
+  "acceleration": ["velocity"],
+  "mass": ["scalar"],
+  "inertia": ["mass"],
+  "force": ["mass", "acceleration", "inertia"],
+  "momentum": ["mass", "velocity"],
+  "friction": ["force"],
+  "work": ["force", "displacement"],
+  "energy": ["work"],
+  "power": ["work", "energy"]
+}

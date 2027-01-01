@@ -1,0 +1,77 @@
+{
+  "scalar": {
+    "kannada": "ಅದಿಶ ರಾಶಿ (Adisha Rashi)",
+    "simple_en": "A quantity with only magnitude (size), no direction.",
+    "analogy": "Like saying 'I drank 2 litres of water'—direction doesn't matter."
+  },
+  "vector": {
+    "kannada": "ಸದಿಶ ರಾಶಿ (Sadisha Rashi)",
+    "simple_en": "A quantity with both magnitude and direction.",
+    "analogy": "Like saying 'walk 500 m North'—both distance and direction matter."
+  },
+  "distance": {
+    "kannada": "ದೂರ (Doora)",
+    "simple_en": "Total path length covered by a moving object (scalar).",
+    "analogy": "Like the total reading added on a bike's odometer."
+  },
+  "displacement": {
+    "kannada": "ಸ್ಥಾನಪಲ್ಲಟ (Sthanapallata)",
+    "simple_en": "Shortest straight-line change from start to end point (vector).",
+    "analogy": "If you walk around a park and return to the gate, distance is huge but displacement is zero."
+  },
+  "speed": {
+    "kannada": "ಜವ (Java)",
+    "simple_en": "How fast distance is covered per unit time (scalar).",
+    "analogy": "A bus meter showing 50 km/h without telling which direction it goes."
+  },
+  "velocity": {
+    "kannada": "ವೇಗ (Vega)",
+    "simple_en": "Rate of change of displacement with direction (vector).",
+    "analogy": "Saying a train travels 60 km/h towards Mysuru."
+  },
+  "acceleration": {
+    "kannada": "ವೇಗೋತ್ಕರ್ಷ (Vegotkarsha)",
+    "simple_en": "How quickly velocity changes with time.",
+    "analogy": "Twisting a scooter's accelerator to pick up speed after a green signal."
+  },
+  "mass": {
+    "kannada": "ದ್ರವ್ಯರಾಶಿ (Dravyarashi)",
+    "simple_en": "Amount of matter inside an object.",
+    "analogy": "A full rice sack has more mass than an empty sack—even on the Moon."
+  },
+  "inertia": {
+    "kannada": "ಜಡತ್ವ (Jadatva)",
+    "simple_en": "Tendency of an object to resist any change in its state of motion.",
+    "analogy": "Standing passengers lurch forward when a bus brakes suddenly."
+  },
+  "force": {
+    "kannada": "ಬಲ (Bala)",
+    "simple_en": "A push or pull that can change an object's motion or shape (F = m × a).",
+    "analogy": "Pushing a stalled bicycle to get it moving."
+  },
+  "momentum": {
+    "kannada": "ಸಂವೇಗ (Samvega)",
+    "simple_en": "Quantity of motion of a moving body (p = m × v).",
+    "analogy": "A loaded truck is much harder to stop than a bicycle at the same speed."
+  },
+  "friction": {
+    "kannada": "ಘರ್ಷಣೆ (Gharshaney)",
+    "simple_en": "Force that opposes sliding between two surfaces in contact.",
+    "analogy": "Why your shoes grip the road while walking and don't slip."
+  },
+  "work": {
+    "kannada": "ಕೆಲಸ (Kelasa)",
+    "simple_en": "Done when a force moves an object through a displacement (W = F × d).",
+    "analogy": "Lifting a school bag upward does work; holding it still while standing does zero physics work."
+  },
+  "energy": {
+    "kannada": "ಶಕ್ತಿ (Shakti)",
+    "simple_en": "The capacity to do work.",
+    "analogy": "Like battery charge stored in a phone that lets it run apps."
+  },
+  "power": {
+    "kannada": "ಸಾಮರ್ಥ್ಯ (Samarthya)",
+    "simple_en": "How fast work is done or energy is used (P = W / t).",
+    "analogy": "Two motors lift the same water tank; the one that finishes faster has more power."
+  }
+}

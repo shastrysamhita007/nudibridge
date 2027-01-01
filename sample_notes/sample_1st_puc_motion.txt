@@ -1,0 +1,5 @@
+In 1st PUC Physics, we study how objects move. A moving car has speed,
+velocity, and acceleration. When the driver presses the brakes, friction
+and force act against the car's inertia and momentum. Lifting a bag uses
+energy, does work, and depends on the machine's power. Remember, displacement
+is a vector while distance is a scalar.
